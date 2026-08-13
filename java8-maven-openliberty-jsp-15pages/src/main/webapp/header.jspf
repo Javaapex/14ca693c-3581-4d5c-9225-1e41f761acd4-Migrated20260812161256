@@ -1,0 +1,11 @@
+<header>
+    <h1>Employee Management Portal</h1>
+    <nav>
+        <a href="home.jsp">Home</a> |
+        <a href="employees.jsp">Employees</a> |
+        <a href="departments.jsp">Departments</a> |
+        <a href="projects.jsp">Projects</a> |
+        <a href="reports.jsp">Reports</a>
+    </nav>
+    <hr>
+</header>

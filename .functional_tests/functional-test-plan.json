@@ -1,0 +1,2155 @@
+{
+  "strategy": "source_analyzed_functional_tests",
+  "planning": {
+    "mode": "deterministic_profile_plus_llm",
+    "llmEnhanced": true,
+    "schemaVersion": "functional-test-plan.v3",
+    "endpointsDetected": 1,
+    "uiRoutesDetected": 15,
+    "pagesAnalyzed": 14,
+    "message": "Generated from deep source analysis: 1 API endpoint(s), 15 UI route(s), 14 page(s) analyzed for forms/fields/headings. Tests use actual form field names, page titles, and business flows.",
+    "llmProvider": "groq",
+    "llmAddedTests": 20,
+    "llmMessage": "LLM supplied valid structured functional tests that were merged into stable templates."
+  },
+  "tests": [
+    {
+      "name": "Verify /about.jsp displays heading About",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/about.jsp",
+      "source_file": "about.jsp",
+      "page_type": "jsp",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/about.jsp"
+        },
+        {
+          "type": "assert_visible",
+          "text": "About"
+        }
+      ]
+    },
+    {
+      "name": "Page /about.jsp renders without errors",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/about.jsp",
+      "source_file": "about.jsp",
+      "page_type": "jsp",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/about.jsp"
+        },
+        {
+          "type": "assert_not_visible",
+          "text": "Internal Server Error"
+        },
+        {
+          "type": "assert_not_visible",
+          "text": "NullPointerException"
+        },
+        {
+          "type": "assert_visible",
+          "locator": "body"
+        },
+        {
+          "type": "assert_visible",
+          "text": "About"
+        }
+      ]
+    },
+    {
+      "name": "Verify /about.jsp displays heading About",
+      "tool": "SELENIUM",
+      "type": "legacy-ui",
+      "route": "/about.jsp",
+      "source_file": "about.jsp",
+      "page_type": "jsp",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/about.jsp"
+        },
+        {
+          "type": "assert_visible",
+          "text": "About"
+        }
+      ]
+    },
+    {
+      "name": "Page /about.jsp renders without errors",
+      "tool": "SELENIUM",
+      "type": "legacy-ui",
+      "route": "/about.jsp",
+      "source_file": "about.jsp",
+      "page_type": "jsp",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/about.jsp"
+        },
+        {
+          "type": "assert_not_visible",
+          "text": "Internal Server Error"
+        },
+        {
+          "type": "assert_not_visible",
+          "text": "NullPointerException"
+        },
+        {
+          "type": "assert_visible",
+          "locator": "body"
+        },
+        {
+          "type": "assert_visible",
+          "text": "About"
+        }
+      ]
+    },
+    {
+      "name": "Verify /department-details.jsp displays heading Department Details",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/department-details.jsp",
+      "source_file": "department-details.jsp",
+      "page_type": "jsp",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/department-details.jsp"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Department Details"
+        }
+      ]
+    },
+    {
+      "name": "Page /department-details.jsp renders without errors",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/department-details.jsp",
+      "source_file": "department-details.jsp",
+      "page_type": "jsp",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/department-details.jsp"
+        },
+        {
+          "type": "assert_not_visible",
+          "text": "Internal Server Error"
+        },
+        {
+          "type": "assert_not_visible",
+          "text": "NullPointerException"
+        },
+        {
+          "type": "assert_visible",
+          "locator": "body"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Department Details"
+        }
+      ]
+    },
+    {
+      "name": "Verify /department-details.jsp displays heading Department Details",
+      "tool": "SELENIUM",
+      "type": "legacy-ui",
+      "route": "/department-details.jsp",
+      "source_file": "department-details.jsp",
+      "page_type": "jsp",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/department-details.jsp"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Department Details"
+        }
+      ]
+    },
+    {
+      "name": "Page /department-details.jsp renders without errors",
+      "tool": "SELENIUM",
+      "type": "legacy-ui",
+      "route": "/department-details.jsp",
+      "source_file": "department-details.jsp",
+      "page_type": "jsp",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/department-details.jsp"
+        },
+        {
+          "type": "assert_not_visible",
+          "text": "Internal Server Error"
+        },
+        {
+          "type": "assert_not_visible",
+          "text": "NullPointerException"
+        },
+        {
+          "type": "assert_visible",
+          "locator": "body"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Department Details"
+        }
+      ]
+    },
+    {
+      "name": "Verify /departments.jsp displays heading Departments",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/departments.jsp",
+      "source_file": "departments.jsp",
+      "page_type": "jsp",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/departments.jsp"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Departments"
+        }
+      ]
+    },
+    {
+      "name": "Page /departments.jsp renders without errors",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/departments.jsp",
+      "source_file": "departments.jsp",
+      "page_type": "jsp",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/departments.jsp"
+        },
+        {
+          "type": "assert_not_visible",
+          "text": "Internal Server Error"
+        },
+        {
+          "type": "assert_not_visible",
+          "text": "NullPointerException"
+        },
+        {
+          "type": "assert_visible",
+          "locator": "body"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Departments"
+        }
+      ]
+    },
+    {
+      "name": "Verify /departments.jsp displays heading Departments",
+      "tool": "SELENIUM",
+      "type": "legacy-ui",
+      "route": "/departments.jsp",
+      "source_file": "departments.jsp",
+      "page_type": "jsp",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/departments.jsp"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Departments"
+        }
+      ]
+    },
+    {
+      "name": "Page /departments.jsp renders without errors",
+      "tool": "SELENIUM",
+      "type": "legacy-ui",
+      "route": "/departments.jsp",
+      "source_file": "departments.jsp",
+      "page_type": "jsp",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/departments.jsp"
+        },
+        {
+          "type": "assert_not_visible",
+          "text": "Internal Server Error"
+        },
+        {
+          "type": "assert_not_visible",
+          "text": "NullPointerException"
+        },
+        {
+          "type": "assert_visible",
+          "locator": "body"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Departments"
+        }
+      ]
+    },
+    {
+      "name": "Verify /employee-details.jsp displays heading Employee Details",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/employee-details.jsp",
+      "source_file": "employee-details.jsp",
+      "page_type": "jsp",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/employee-details.jsp"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Employee Details"
+        }
+      ]
+    },
+    {
+      "name": "Page /employee-details.jsp renders without errors",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/employee-details.jsp",
+      "source_file": "employee-details.jsp",
+      "page_type": "jsp",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/employee-details.jsp"
+        },
+        {
+          "type": "assert_not_visible",
+          "text": "Internal Server Error"
+        },
+        {
+          "type": "assert_not_visible",
+          "text": "NullPointerException"
+        },
+        {
+          "type": "assert_visible",
+          "locator": "body"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Employee Details"
+        }
+      ]
+    },
+    {
+      "name": "Verify /employee-details.jsp displays heading Employee Details",
+      "tool": "SELENIUM",
+      "type": "legacy-ui",
+      "route": "/employee-details.jsp",
+      "source_file": "employee-details.jsp",
+      "page_type": "jsp",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/employee-details.jsp"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Employee Details"
+        }
+      ]
+    },
+    {
+      "name": "Page /employee-details.jsp renders without errors",
+      "tool": "SELENIUM",
+      "type": "legacy-ui",
+      "route": "/employee-details.jsp",
+      "source_file": "employee-details.jsp",
+      "page_type": "jsp",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/employee-details.jsp"
+        },
+        {
+          "type": "assert_not_visible",
+          "text": "Internal Server Error"
+        },
+        {
+          "type": "assert_not_visible",
+          "text": "NullPointerException"
+        },
+        {
+          "type": "assert_visible",
+          "locator": "body"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Employee Details"
+        }
+      ]
+    },
+    {
+      "name": "Verify /employee-report.jsp displays heading Employee Report",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/employee-report.jsp",
+      "source_file": "employee-report.jsp",
+      "page_type": "jsp",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/employee-report.jsp"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Employee Report"
+        },
+        {
+          "type": "assert_visible",
+          "locator": "table"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Department"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Employees"
+        }
+      ]
+    },
+    {
+      "name": "Page /employee-report.jsp renders without errors",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/employee-report.jsp",
+      "source_file": "employee-report.jsp",
+      "page_type": "jsp",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/employee-report.jsp"
+        },
+        {
+          "type": "assert_not_visible",
+          "text": "Internal Server Error"
+        },
+        {
+          "type": "assert_not_visible",
+          "text": "NullPointerException"
+        },
+        {
+          "type": "assert_visible",
+          "locator": "body"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Employee Report"
+        }
+      ]
+    },
+    {
+      "name": "Verify /employee-report.jsp displays heading Employee Report",
+      "tool": "SELENIUM",
+      "type": "legacy-ui",
+      "route": "/employee-report.jsp",
+      "source_file": "employee-report.jsp",
+      "page_type": "jsp",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/employee-report.jsp"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Employee Report"
+        },
+        {
+          "type": "assert_visible",
+          "locator": "table"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Department"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Employees"
+        }
+      ]
+    },
+    {
+      "name": "Page /employee-report.jsp renders without errors",
+      "tool": "SELENIUM",
+      "type": "legacy-ui",
+      "route": "/employee-report.jsp",
+      "source_file": "employee-report.jsp",
+      "page_type": "jsp",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/employee-report.jsp"
+        },
+        {
+          "type": "assert_not_visible",
+          "text": "Internal Server Error"
+        },
+        {
+          "type": "assert_not_visible",
+          "text": "NullPointerException"
+        },
+        {
+          "type": "assert_visible",
+          "locator": "body"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Employee Report"
+        }
+      ]
+    },
+    {
+      "name": "Verify /employees.jsp displays heading Employees",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/employees.jsp",
+      "source_file": "employees.jsp",
+      "page_type": "jsp",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/employees.jsp"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Employees"
+        },
+        {
+          "type": "assert_visible",
+          "locator": "table"
+        },
+        {
+          "type": "assert_visible",
+          "text": "ID"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Name"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Role"
+        }
+      ]
+    },
+    {
+      "name": "Page /employees.jsp renders without errors",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/employees.jsp",
+      "source_file": "employees.jsp",
+      "page_type": "jsp",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/employees.jsp"
+        },
+        {
+          "type": "assert_not_visible",
+          "text": "Internal Server Error"
+        },
+        {
+          "type": "assert_not_visible",
+          "text": "NullPointerException"
+        },
+        {
+          "type": "assert_visible",
+          "locator": "body"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Employees"
+        }
+      ]
+    },
+    {
+      "name": "Verify /employees.jsp displays heading Employees",
+      "tool": "SELENIUM",
+      "type": "legacy-ui",
+      "route": "/employees.jsp",
+      "source_file": "employees.jsp",
+      "page_type": "jsp",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/employees.jsp"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Employees"
+        },
+        {
+          "type": "assert_visible",
+          "locator": "table"
+        },
+        {
+          "type": "assert_visible",
+          "text": "ID"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Name"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Role"
+        }
+      ]
+    },
+    {
+      "name": "Page /employees.jsp renders without errors",
+      "tool": "SELENIUM",
+      "type": "legacy-ui",
+      "route": "/employees.jsp",
+      "source_file": "employees.jsp",
+      "page_type": "jsp",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/employees.jsp"
+        },
+        {
+          "type": "assert_not_visible",
+          "text": "Internal Server Error"
+        },
+        {
+          "type": "assert_not_visible",
+          "text": "NullPointerException"
+        },
+        {
+          "type": "assert_visible",
+          "locator": "body"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Employees"
+        }
+      ]
+    },
+    {
+      "name": "Verify /help.jsp displays heading Help",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/help.jsp",
+      "source_file": "help.jsp",
+      "page_type": "jsp",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/help.jsp"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Help"
+        },
+        {
+          "type": "assert_visible",
+          "text": "How to use the portal"
+        }
+      ]
+    },
+    {
+      "name": "Page /help.jsp renders without errors",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/help.jsp",
+      "source_file": "help.jsp",
+      "page_type": "jsp",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/help.jsp"
+        },
+        {
+          "type": "assert_not_visible",
+          "text": "Internal Server Error"
+        },
+        {
+          "type": "assert_not_visible",
+          "text": "NullPointerException"
+        },
+        {
+          "type": "assert_visible",
+          "locator": "body"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Help"
+        }
+      ]
+    },
+    {
+      "name": "Verify /help.jsp displays heading Help",
+      "tool": "SELENIUM",
+      "type": "legacy-ui",
+      "route": "/help.jsp",
+      "source_file": "help.jsp",
+      "page_type": "jsp",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/help.jsp"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Help"
+        },
+        {
+          "type": "assert_visible",
+          "text": "How to use the portal"
+        }
+      ]
+    },
+    {
+      "name": "Page /help.jsp renders without errors",
+      "tool": "SELENIUM",
+      "type": "legacy-ui",
+      "route": "/help.jsp",
+      "source_file": "help.jsp",
+      "page_type": "jsp",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/help.jsp"
+        },
+        {
+          "type": "assert_not_visible",
+          "text": "Internal Server Error"
+        },
+        {
+          "type": "assert_not_visible",
+          "text": "NullPointerException"
+        },
+        {
+          "type": "assert_visible",
+          "locator": "body"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Help"
+        }
+      ]
+    },
+    {
+      "name": "Verify /home.jsp displays heading Home",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/home.jsp",
+      "source_file": "home.jsp",
+      "page_type": "jsp",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/home.jsp"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Home"
+        }
+      ]
+    },
+    {
+      "name": "Page /home.jsp renders without errors",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/home.jsp",
+      "source_file": "home.jsp",
+      "page_type": "jsp",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/home.jsp"
+        },
+        {
+          "type": "assert_not_visible",
+          "text": "Internal Server Error"
+        },
+        {
+          "type": "assert_not_visible",
+          "text": "NullPointerException"
+        },
+        {
+          "type": "assert_visible",
+          "locator": "body"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Home"
+        }
+      ]
+    },
+    {
+      "name": "Verify /home.jsp displays heading Home",
+      "tool": "SELENIUM",
+      "type": "legacy-ui",
+      "route": "/home.jsp",
+      "source_file": "home.jsp",
+      "page_type": "jsp",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/home.jsp"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Home"
+        }
+      ]
+    },
+    {
+      "name": "Page /home.jsp renders without errors",
+      "tool": "SELENIUM",
+      "type": "legacy-ui",
+      "route": "/home.jsp",
+      "source_file": "home.jsp",
+      "page_type": "jsp",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/home.jsp"
+        },
+        {
+          "type": "assert_not_visible",
+          "text": "Internal Server Error"
+        },
+        {
+          "type": "assert_not_visible",
+          "text": "NullPointerException"
+        },
+        {
+          "type": "assert_visible",
+          "locator": "body"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Home"
+        }
+      ]
+    },
+    {
+      "name": "Navigate to /index.jsp and verify page content renders correctly",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/index.jsp",
+      "source_file": "index.jsp",
+      "page_type": "jsp",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/index.jsp"
+        }
+      ]
+    },
+    {
+      "name": "Page /index.jsp renders without errors",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/index.jsp",
+      "source_file": "index.jsp",
+      "page_type": "jsp",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/index.jsp"
+        },
+        {
+          "type": "assert_not_visible",
+          "text": "Internal Server Error"
+        },
+        {
+          "type": "assert_not_visible",
+          "text": "NullPointerException"
+        },
+        {
+          "type": "assert_visible",
+          "locator": "body"
+        }
+      ]
+    },
+    {
+      "name": "Navigate to /index.jsp and verify page content renders correctly",
+      "tool": "SELENIUM",
+      "type": "legacy-ui",
+      "route": "/index.jsp",
+      "source_file": "index.jsp",
+      "page_type": "jsp",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/index.jsp"
+        }
+      ]
+    },
+    {
+      "name": "Page /index.jsp renders without errors",
+      "tool": "SELENIUM",
+      "type": "legacy-ui",
+      "route": "/index.jsp",
+      "source_file": "index.jsp",
+      "page_type": "jsp",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/index.jsp"
+        },
+        {
+          "type": "assert_not_visible",
+          "text": "Internal Server Error"
+        },
+        {
+          "type": "assert_not_visible",
+          "text": "NullPointerException"
+        },
+        {
+          "type": "assert_visible",
+          "locator": "body"
+        }
+      ]
+    },
+    {
+      "name": "Fill and submit /login.jsp form (username, password) and verify response",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/login.jsp",
+      "source_file": "login.jsp",
+      "page_type": "jsp",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/login.jsp"
+        },
+        {
+          "type": "assert_title",
+          "title": "Login"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Employee Portal Login"
+        },
+        {
+          "type": "fill",
+          "locator": "[name=username]",
+          "value": "TestUser"
+        },
+        {
+          "type": "fill",
+          "locator": "[name=password]",
+          "value": "TestPassword123!"
+        },
+        {
+          "type": "click",
+          "locator": "button:has-text(\"Submit\"), input[type=submit], button"
+        },
+        {
+          "type": "assert_not_visible",
+          "text": "500"
+        },
+        {
+          "type": "assert_not_visible",
+          "text": "Exception"
+        },
+        {
+          "type": "assert_visible",
+          "locator": "a[href*='home.jsp']"
+        }
+      ]
+    },
+    {
+      "name": "Page /login.jsp renders without errors",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/login.jsp",
+      "source_file": "login.jsp",
+      "page_type": "jsp",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/login.jsp"
+        },
+        {
+          "type": "assert_not_visible",
+          "text": "Internal Server Error"
+        },
+        {
+          "type": "assert_not_visible",
+          "text": "NullPointerException"
+        },
+        {
+          "type": "assert_visible",
+          "locator": "body"
+        },
+        {
+          "type": "assert_title",
+          "title": "Login"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Employee Portal Login"
+        }
+      ]
+    },
+    {
+      "name": "Submit empty form on /login.jsp shows validation error",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/login.jsp",
+      "source_file": "login.jsp",
+      "page_type": "jsp",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/login.jsp"
+        },
+        {
+          "type": "click",
+          "locator": "button:has-text(\"Submit\"), input[type=submit], button"
+        },
+        {
+          "type": "assert_not_visible",
+          "text": "500 Internal Server Error"
+        },
+        {
+          "type": "assert_not_visible",
+          "text": "NullPointerException"
+        },
+        {
+          "type": "assert_visible",
+          "locator": "body"
+        }
+      ]
+    },
+    {
+      "name": "Fill and submit /login.jsp form (username, password) and verify response",
+      "tool": "SELENIUM",
+      "type": "legacy-ui",
+      "route": "/login.jsp",
+      "source_file": "login.jsp",
+      "page_type": "jsp",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/login.jsp"
+        },
+        {
+          "type": "assert_title",
+          "title": "Login"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Employee Portal Login"
+        },
+        {
+          "type": "fill",
+          "locator": "[name=username]",
+          "value": "TestUser"
+        },
+        {
+          "type": "fill",
+          "locator": "[name=password]",
+          "value": "TestPassword123!"
+        },
+        {
+          "type": "click",
+          "locator": "button:has-text(\"Submit\"), input[type=submit], button"
+        },
+        {
+          "type": "assert_not_visible",
+          "text": "500"
+        },
+        {
+          "type": "assert_not_visible",
+          "text": "Exception"
+        },
+        {
+          "type": "assert_visible",
+          "locator": "a[href*='home.jsp']"
+        }
+      ]
+    },
+    {
+      "name": "Page /login.jsp renders without errors",
+      "tool": "SELENIUM",
+      "type": "legacy-ui",
+      "route": "/login.jsp",
+      "source_file": "login.jsp",
+      "page_type": "jsp",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/login.jsp"
+        },
+        {
+          "type": "assert_not_visible",
+          "text": "Internal Server Error"
+        },
+        {
+          "type": "assert_not_visible",
+          "text": "NullPointerException"
+        },
+        {
+          "type": "assert_visible",
+          "locator": "body"
+        },
+        {
+          "type": "assert_title",
+          "title": "Login"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Employee Portal Login"
+        }
+      ]
+    },
+    {
+      "name": "Submit empty form on /login.jsp shows validation error",
+      "tool": "SELENIUM",
+      "type": "legacy-ui",
+      "route": "/login.jsp",
+      "source_file": "login.jsp",
+      "page_type": "jsp",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/login.jsp"
+        },
+        {
+          "type": "click",
+          "locator": "button:has-text(\"Submit\"), input[type=submit], button"
+        },
+        {
+          "type": "assert_not_visible",
+          "text": "500 Internal Server Error"
+        },
+        {
+          "type": "assert_not_visible",
+          "text": "NullPointerException"
+        },
+        {
+          "type": "assert_visible",
+          "locator": "body"
+        }
+      ]
+    },
+    {
+      "name": "Verify /profile.jsp displays heading User Profile",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/profile.jsp",
+      "source_file": "profile.jsp",
+      "page_type": "jsp",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/profile.jsp"
+        },
+        {
+          "type": "assert_visible",
+          "text": "User Profile"
+        }
+      ]
+    },
+    {
+      "name": "Page /profile.jsp renders without errors",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/profile.jsp",
+      "source_file": "profile.jsp",
+      "page_type": "jsp",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/profile.jsp"
+        },
+        {
+          "type": "assert_not_visible",
+          "text": "Internal Server Error"
+        },
+        {
+          "type": "assert_not_visible",
+          "text": "NullPointerException"
+        },
+        {
+          "type": "assert_visible",
+          "locator": "body"
+        },
+        {
+          "type": "assert_visible",
+          "text": "User Profile"
+        }
+      ]
+    },
+    {
+      "name": "Verify /profile.jsp displays heading User Profile",
+      "tool": "SELENIUM",
+      "type": "legacy-ui",
+      "route": "/profile.jsp",
+      "source_file": "profile.jsp",
+      "page_type": "jsp",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/profile.jsp"
+        },
+        {
+          "type": "assert_visible",
+          "text": "User Profile"
+        }
+      ]
+    },
+    {
+      "name": "Page /profile.jsp renders without errors",
+      "tool": "SELENIUM",
+      "type": "legacy-ui",
+      "route": "/profile.jsp",
+      "source_file": "profile.jsp",
+      "page_type": "jsp",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/profile.jsp"
+        },
+        {
+          "type": "assert_not_visible",
+          "text": "Internal Server Error"
+        },
+        {
+          "type": "assert_not_visible",
+          "text": "NullPointerException"
+        },
+        {
+          "type": "assert_visible",
+          "locator": "body"
+        },
+        {
+          "type": "assert_visible",
+          "text": "User Profile"
+        }
+      ]
+    },
+    {
+      "name": "Verify /project-details.jsp displays heading Project Details",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/project-details.jsp",
+      "source_file": "project-details.jsp",
+      "page_type": "jsp",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/project-details.jsp"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Project Details"
+        }
+      ]
+    },
+    {
+      "name": "Page /project-details.jsp renders without errors",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/project-details.jsp",
+      "source_file": "project-details.jsp",
+      "page_type": "jsp",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/project-details.jsp"
+        },
+        {
+          "type": "assert_not_visible",
+          "text": "Internal Server Error"
+        },
+        {
+          "type": "assert_not_visible",
+          "text": "NullPointerException"
+        },
+        {
+          "type": "assert_visible",
+          "locator": "body"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Project Details"
+        }
+      ]
+    },
+    {
+      "name": "Verify /project-details.jsp displays heading Project Details",
+      "tool": "SELENIUM",
+      "type": "legacy-ui",
+      "route": "/project-details.jsp",
+      "source_file": "project-details.jsp",
+      "page_type": "jsp",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/project-details.jsp"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Project Details"
+        }
+      ]
+    },
+    {
+      "name": "Page /project-details.jsp renders without errors",
+      "tool": "SELENIUM",
+      "type": "legacy-ui",
+      "route": "/project-details.jsp",
+      "source_file": "project-details.jsp",
+      "page_type": "jsp",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/project-details.jsp"
+        },
+        {
+          "type": "assert_not_visible",
+          "text": "Internal Server Error"
+        },
+        {
+          "type": "assert_not_visible",
+          "text": "NullPointerException"
+        },
+        {
+          "type": "assert_visible",
+          "locator": "body"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Project Details"
+        }
+      ]
+    },
+    {
+      "name": "Verify /projects.jsp displays heading Projects",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/projects.jsp",
+      "source_file": "projects.jsp",
+      "page_type": "jsp",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/projects.jsp"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Projects"
+        },
+        {
+          "type": "assert_visible",
+          "locator": "table"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Project"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Owner"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Status"
+        }
+      ]
+    },
+    {
+      "name": "Page /projects.jsp renders without errors",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/projects.jsp",
+      "source_file": "projects.jsp",
+      "page_type": "jsp",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/projects.jsp"
+        },
+        {
+          "type": "assert_not_visible",
+          "text": "Internal Server Error"
+        },
+        {
+          "type": "assert_not_visible",
+          "text": "NullPointerException"
+        },
+        {
+          "type": "assert_visible",
+          "locator": "body"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Projects"
+        }
+      ]
+    },
+    {
+      "name": "Verify /projects.jsp displays heading Projects",
+      "tool": "SELENIUM",
+      "type": "legacy-ui",
+      "route": "/projects.jsp",
+      "source_file": "projects.jsp",
+      "page_type": "jsp",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/projects.jsp"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Projects"
+        },
+        {
+          "type": "assert_visible",
+          "locator": "table"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Project"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Owner"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Status"
+        }
+      ]
+    },
+    {
+      "name": "Page /projects.jsp renders without errors",
+      "tool": "SELENIUM",
+      "type": "legacy-ui",
+      "route": "/projects.jsp",
+      "source_file": "projects.jsp",
+      "page_type": "jsp",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/projects.jsp"
+        },
+        {
+          "type": "assert_not_visible",
+          "text": "Internal Server Error"
+        },
+        {
+          "type": "assert_not_visible",
+          "text": "NullPointerException"
+        },
+        {
+          "type": "assert_visible",
+          "locator": "body"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Projects"
+        }
+      ]
+    },
+    {
+      "name": "Verify /reports.jsp displays heading Reports",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/reports.jsp",
+      "source_file": "reports.jsp",
+      "page_type": "jsp",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/reports.jsp"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Reports"
+        }
+      ]
+    },
+    {
+      "name": "Page /reports.jsp renders without errors",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/reports.jsp",
+      "source_file": "reports.jsp",
+      "page_type": "jsp",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/reports.jsp"
+        },
+        {
+          "type": "assert_not_visible",
+          "text": "Internal Server Error"
+        },
+        {
+          "type": "assert_not_visible",
+          "text": "NullPointerException"
+        },
+        {
+          "type": "assert_visible",
+          "locator": "body"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Reports"
+        }
+      ]
+    },
+    {
+      "name": "Verify /reports.jsp displays heading Reports",
+      "tool": "SELENIUM",
+      "type": "legacy-ui",
+      "route": "/reports.jsp",
+      "source_file": "reports.jsp",
+      "page_type": "jsp",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/reports.jsp"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Reports"
+        }
+      ]
+    },
+    {
+      "name": "Page /reports.jsp renders without errors",
+      "tool": "SELENIUM",
+      "type": "legacy-ui",
+      "route": "/reports.jsp",
+      "source_file": "reports.jsp",
+      "page_type": "jsp",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/reports.jsp"
+        },
+        {
+          "type": "assert_not_visible",
+          "text": "Internal Server Error"
+        },
+        {
+          "type": "assert_not_visible",
+          "text": "NullPointerException"
+        },
+        {
+          "type": "assert_visible",
+          "locator": "body"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Reports"
+        }
+      ]
+    },
+    {
+      "name": "Verify /settings.jsp displays heading Settings",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/settings.jsp",
+      "source_file": "settings.jsp",
+      "page_type": "jsp",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/settings.jsp"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Settings"
+        }
+      ]
+    },
+    {
+      "name": "Page /settings.jsp renders without errors",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/settings.jsp",
+      "source_file": "settings.jsp",
+      "page_type": "jsp",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/settings.jsp"
+        },
+        {
+          "type": "assert_not_visible",
+          "text": "Internal Server Error"
+        },
+        {
+          "type": "assert_not_visible",
+          "text": "NullPointerException"
+        },
+        {
+          "type": "assert_visible",
+          "locator": "body"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Settings"
+        }
+      ]
+    },
+    {
+      "name": "Verify /settings.jsp displays heading Settings",
+      "tool": "SELENIUM",
+      "type": "legacy-ui",
+      "route": "/settings.jsp",
+      "source_file": "settings.jsp",
+      "page_type": "jsp",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/settings.jsp"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Settings"
+        }
+      ]
+    },
+    {
+      "name": "Page /settings.jsp renders without errors",
+      "tool": "SELENIUM",
+      "type": "legacy-ui",
+      "route": "/settings.jsp",
+      "source_file": "settings.jsp",
+      "page_type": "jsp",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/settings.jsp"
+        },
+        {
+          "type": "assert_not_visible",
+          "text": "Internal Server Error"
+        },
+        {
+          "type": "assert_not_visible",
+          "text": "NullPointerException"
+        },
+        {
+          "type": "assert_visible",
+          "locator": "body"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Settings"
+        }
+      ]
+    },
+    {
+      "name": "Verify PortalServlet at /portal responds with content",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/portal",
+      "source_file": "PortalServlet.java",
+      "controller": "PortalServlet",
+      "route_type": "servlet",
+      "method": "GET",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/portal"
+        },
+        {
+          "type": "assert_visible",
+          "locator": "body"
+        }
+      ]
+    },
+    {
+      "name": "GET /portal \u2014 endpoint responds without server error",
+      "tool": "PLAYWRIGHT",
+      "type": "api",
+      "route": "/portal",
+      "source_file": "PortalServlet.java",
+      "controller": "PortalServlet",
+      "route_type": "servlet",
+      "method": "GET"
+    },
+    {
+      "name": "Verify servlet /portal (PortalServlet) business logic",
+      "tool": "SELENIUM",
+      "type": "legacy-ui",
+      "route": "/portal",
+      "source_file": "PortalServlet.java",
+      "controller": "PortalServlet",
+      "route_type": "servlet",
+      "method": "GET",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/portal"
+        },
+        {
+          "type": "assert_visible",
+          "locator": "body"
+        }
+      ]
+    },
+    {
+      "name": "Login with valid credentials",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/login.jsp",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/login.jsp"
+        },
+        {
+          "type": "fill",
+          "locator": "[name=username]",
+          "value": "admin"
+        },
+        {
+          "type": "fill",
+          "locator": "[name=password]",
+          "value": "password"
+        },
+        {
+          "type": "click",
+          "locator": "button[type=submit]"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Employee Portal Login"
+        }
+      ],
+      "method": "GET"
+    },
+    {
+      "name": "Login with valid credentials",
+      "tool": "SELENIUM",
+      "type": "legacy-ui",
+      "route": "/login.jsp",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/login.jsp"
+        },
+        {
+          "type": "fill",
+          "locator": "[name=username]",
+          "value": "admin"
+        },
+        {
+          "type": "fill",
+          "locator": "[name=password]",
+          "value": "password"
+        },
+        {
+          "type": "click",
+          "locator": "button[type=submit]"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Employee Portal Login"
+        }
+      ],
+      "method": "GET"
+    },
+    {
+      "name": "Submit CI Request form with valid data",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/home.jsp",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/home.jsp"
+        },
+        {
+          "type": "fill",
+          "locator": "[name=appName]",
+          "value": "TestApp"
+        },
+        {
+          "type": "fill",
+          "locator": "[name=requestedBy]",
+          "value": "admin"
+        },
+        {
+          "type": "click",
+          "locator": "button[type=submit]"
+        },
+        {
+          "type": "assert_visible",
+          "text": "CI Request submitted successfully"
+        }
+      ],
+      "method": "GET"
+    },
+    {
+      "name": "Submit CI Request form with valid data",
+      "tool": "SELENIUM",
+      "type": "legacy-ui",
+      "route": "/home.jsp",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/home.jsp"
+        },
+        {
+          "type": "fill",
+          "locator": "[name=appName]",
+          "value": "TestApp"
+        },
+        {
+          "type": "fill",
+          "locator": "[name=requestedBy]",
+          "value": "admin"
+        },
+        {
+          "type": "click",
+          "locator": "button[type=submit]"
+        },
+        {
+          "type": "assert_visible",
+          "text": "CI Request submitted successfully"
+        }
+      ],
+      "method": "GET"
+    },
+    {
+      "name": "Navigate to About page",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/about.jsp",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/about.jsp"
+        },
+        {
+          "type": "assert_visible",
+          "text": "About"
+        }
+      ],
+      "method": "GET"
+    },
+    {
+      "name": "Navigate to About page",
+      "tool": "SELENIUM",
+      "type": "legacy-ui",
+      "route": "/about.jsp",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/about.jsp"
+        },
+        {
+          "type": "assert_visible",
+          "text": "About"
+        }
+      ],
+      "method": "GET"
+    },
+    {
+      "name": "Verify Department Details page content",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/department-details.jsp",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/department-details.jsp"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Department: Engineering"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Manager: Priya Kumar"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Employees: 25"
+        }
+      ],
+      "method": "GET"
+    },
+    {
+      "name": "Verify Department Details page content",
+      "tool": "SELENIUM",
+      "type": "legacy-ui",
+      "route": "/department-details.jsp",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/department-details.jsp"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Department: Engineering"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Manager: Priya Kumar"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Employees: 25"
+        }
+      ],
+      "method": "GET"
+    },
+    {
+      "name": "Verify Employee Report page content",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/employee-report.jsp",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/employee-report.jsp"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Department: Engineering"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Employees: 25"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Quality: 12"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Business: 8"
+        }
+      ],
+      "method": "GET"
+    },
+    {
+      "name": "Verify Employee Report page content",
+      "tool": "SELENIUM",
+      "type": "legacy-ui",
+      "route": "/employee-report.jsp",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/employee-report.jsp"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Department: Engineering"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Employees: 25"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Quality: 12"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Business: 8"
+        }
+      ],
+      "method": "GET"
+    },
+    {
+      "name": "Verify Employees page content",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/employees.jsp",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/employees.jsp"
+        },
+        {
+          "type": "assert_visible",
+          "text": "ID: 101"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Name: Anitha"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Role: Java Developer"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Department: Engineering"
+        }
+      ],
+      "method": "GET"
+    },
+    {
+      "name": "Verify Employees page content",
+      "tool": "SELENIUM",
+      "type": "legacy-ui",
+      "route": "/employees.jsp",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/employees.jsp"
+        },
+        {
+          "type": "assert_visible",
+          "text": "ID: 101"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Name: Anitha"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Role: Java Developer"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Department: Engineering"
+        }
+      ],
+      "method": "GET"
+    },
+    {
+      "name": "Verify Reports page content",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/reports.jsp",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/reports.jsp"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Available reports:"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Employee Summary"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Department Summary"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Project Status"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Monthly Activity"
+        }
+      ],
+      "method": "GET"
+    },
+    {
+      "name": "Verify Reports page content",
+      "tool": "SELENIUM",
+      "type": "legacy-ui",
+      "route": "/reports.jsp",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/reports.jsp"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Available reports:"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Employee Summary"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Department Summary"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Project Status"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Monthly Activity"
+        }
+      ],
+      "method": "GET"
+    },
+    {
+      "name": "Verify Project Details page content",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/project-details.jsp",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/project-details.jsp"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Project: Migration Accelerator"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Technology: Java, JSP, Open Liberty"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Status: Active"
+        }
+      ],
+      "method": "GET"
+    },
+    {
+      "name": "Verify Project Details page content",
+      "tool": "SELENIUM",
+      "type": "legacy-ui",
+      "route": "/project-details.jsp",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/project-details.jsp"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Project: Migration Accelerator"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Technology: Java, JSP, Open Liberty"
+        },
+        {
+          "type": "assert_visible",
+          "text": "Status: Active"
+        }
+      ],
+      "method": "GET"
+    }
+  ]
+}

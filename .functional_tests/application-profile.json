@@ -1,0 +1,109 @@
+{
+  "applicationType": "JSP_UI",
+  "frameworkSignals": {
+    "springBoot": false,
+    "restController": false,
+    "mvcController": false,
+    "uiFramework": "JSP",
+    "hasUi": true,
+    "legacyEnterprise": true,
+    "openApiSpec": null,
+    "springBootPackage": ""
+  },
+  "recommendedFunctionalTools": [
+    "PLAYWRIGHT",
+    "SELENIUM"
+  ],
+  "endpoints": [
+    {
+      "method": "GET",
+      "path": "/portal",
+      "source_file": "PortalServlet.java",
+      "controller": "PortalServlet",
+      "route_type": "servlet"
+    }
+  ],
+  "uiRoutes": [
+    {
+      "route": "/about.jsp",
+      "source_file": "about.jsp",
+      "page_type": "jsp"
+    },
+    {
+      "route": "/department-details.jsp",
+      "source_file": "department-details.jsp",
+      "page_type": "jsp"
+    },
+    {
+      "route": "/departments.jsp",
+      "source_file": "departments.jsp",
+      "page_type": "jsp"
+    },
+    {
+      "route": "/employee-details.jsp",
+      "source_file": "employee-details.jsp",
+      "page_type": "jsp"
+    },
+    {
+      "route": "/employee-report.jsp",
+      "source_file": "employee-report.jsp",
+      "page_type": "jsp"
+    },
+    {
+      "route": "/employees.jsp",
+      "source_file": "employees.jsp",
+      "page_type": "jsp"
+    },
+    {
+      "route": "/help.jsp",
+      "source_file": "help.jsp",
+      "page_type": "jsp"
+    },
+    {
+      "route": "/home.jsp",
+      "source_file": "home.jsp",
+      "page_type": "jsp"
+    },
+    {
+      "route": "/index.jsp",
+      "source_file": "index.jsp",
+      "page_type": "jsp"
+    },
+    {
+      "route": "/login.jsp",
+      "source_file": "login.jsp",
+      "page_type": "jsp"
+    },
+    {
+      "route": "/profile.jsp",
+      "source_file": "profile.jsp",
+      "page_type": "jsp"
+    },
+    {
+      "route": "/project-details.jsp",
+      "source_file": "project-details.jsp",
+      "page_type": "jsp"
+    },
+    {
+      "route": "/projects.jsp",
+      "source_file": "projects.jsp",
+      "page_type": "jsp"
+    },
+    {
+      "route": "/reports.jsp",
+      "source_file": "reports.jsp",
+      "page_type": "jsp"
+    },
+    {
+      "route": "/settings.jsp",
+      "source_file": "settings.jsp",
+      "page_type": "jsp"
+    }
+  ],
+  "runtime": {
+    "requiresServerStartup": true,
+    "defaultPort": 8080,
+    "allocatedPort": 53416,
+    "baseUrl": "http://127.0.0.1:53416"
+  }
+}
